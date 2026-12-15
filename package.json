@@ -1,0 +1,13 @@
+{
+  "name": "smartpick",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "start": "npm --prefix backend start",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "test": "npm --prefix backend test && npm --prefix frontend run test:unit && npm --prefix frontend run test:e2e"
+  }
+}
